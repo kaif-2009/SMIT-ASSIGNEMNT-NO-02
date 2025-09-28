@@ -1,0 +1,2 @@
+# SMIT-ASSIGNEMNT-NO-02
+Assignment no 02 (ESSAY)
